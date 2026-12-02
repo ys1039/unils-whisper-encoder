@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.npz
+*.pt
+*.mp4
+*.lmdb/
+outputs/
